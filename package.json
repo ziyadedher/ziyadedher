@@ -24,7 +24,7 @@
     "classnames": "2.5.1",
     "clsx": "2.1.1",
     "framer-motion": "11.18.2",
-    "next": "16.4.6",
+    "next": "16.5.0",
     "onnxruntime-web": "1.31.1",
     "primereact": "10.9.9",
     "prism-react-renderer": "2.4.1",
